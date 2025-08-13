@@ -1,0 +1,27 @@
+.cartoes{ 
+    display: flex;
+   flex-wrap: wrap;
+    align-items: stretch;
+}
+.cartao{
+    flex:0 0 200px;
+    mangin: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 6px 0px rgba(0,0,0,0.3);
+    border-radius: 20px;
+}
+.cartao img{
+    max-width: 100%;
+    border-radius: 20%;
+}
+.cartao.texto{
+    padding: 0 20px 20px;
+    text-align: justify;
+}
+.cartao.texto>button{
+    background-color: gray;
+    border:0;
+    color: white;
+    padding: 10px;
+    width: 100px;
+}

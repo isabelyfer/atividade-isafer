@@ -7,17 +7,73 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="cartoes" id="cartoes">
-     <article class="cartao">
-        <img src="https://curitibacult.com.br/wp-content/uploads/2020/02/buraco-do-padre-ponta-grossa-1024x768.jpg" alt="Uma imagem por dentro do ponto turístico Buraco do Padre, em Ponta Grossa ">
-     <div class="texto">
-        <h3>Buraco do Padre</h3>
-        <p>Um excelente local turistico.</p>
-        <button>Saiba mais</button>
-     </div>
+   <main class="cartoes" id="cartoes">
+      <article class="cartao" id="cartao1">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZAIxTobtJz5Vo62zufX39ogMw-LjLG884sw&s "Jungwon, Heeseung, Jay, Jake, Sunghoon, Sunoo e Ni-ki.">
+      <div class="texto">
+         <h3>ENHYPEN</h3>
+         <p>Enhypen, é um boy-group sul-coreano formado pela empresa Belift Lab, empreendimento conjunto entre as empresas de entretenimento CJ ENM e HYBE Corporation. Formado por meio do reality show de sobrevivência de 2020, I-Land, o grupo é composto por sete integrantes: Jungwon, Heeseung, Jay, Jake, Sunghoon, Sunoo e Ni-ki.</p>
+         <button>Saiba mais</button>
+      </div>
     </article>
- </main>
- <button class="alternar">Alternar</button>
+
+      <article class="cartao desativa" id="cartao2">
+         <img src="https://i.pinimg.com/736x/41/08/ed/4108edc11029d68084618ef333672bad.jpg"alt="Jungwon.">
+      <div class="texto">
+         <h3>JUNGWON</h3>
+         <p>Jungwon é o líder do ENHYPEN devido às suas qualidades de liderança demonstradas durante o programa "I-LAND" e sua personalidade madura e confiável. Ele foi escolhido em vez do membro mais velho, Heeseung, devido à sua capacidade de colocar o grupo em primeiro lugar e inspirar os outros membros. 
+         </p>
+         <button>Saiba mais</button>
+      </div>
+    </article>
+   
+      <article class="cartao">
+         <img src="https://i.pinimg.com/736x/f2/ac/c4/f2acc4518c32b0a9a13b9befda8bc383.jpg"alt="Heeseung">
+      <div class="texto">
+         <h3>HEESUNG</h3>
+         <p>Lee Heeseung, conhecido apenas como Heeseung é um cantor e dançarino sul-coreano. É membro do boy group sul-coreano ENHYPEN sob o Belift Lab formado pelo reality show de sobrevivência I-LAND.</p>
+         <button>Saiba mais</button>
+      </div>
+    </article>
+     <article class="cartao">
+         <img src="https://i.pinimg.com/736x/e4/cd/1e/e4cd1ea3599897d8ded8b15576d48cff.jpg" alt="Sunghoon">
+      <div class="texto">
+         <h3>SUNGHOON</h3>
+         <p>Park Sung-hoon, conhecido mononimamente como Sunghoon, é um cantor e ex-patinador artístico sul-coreano. Em 2020, ele estreou sua carreira musical como integrante do boy group sul-coreano ENHYPEN sob o Belift Lab formado pelo reality show de sobrevivência I-LAND.</p>
+         <button>Saiba mais</button>
+      </div>
+    </article>
+
+      <article class="cartao">
+         <img src="https://i.pinimg.com/736x/bd/50/a3/bd50a330d7d74d359c1bea463e7a3699.jpg"alt="Ni-ki">
+      <div class="texto">
+         <h3>NI-KI</h3>
+         <p>Nishimura Riki é um cantor e dançarino japonês. Ele é integrante e dançarino principal do boy group sul-coreano ENHYPEN sob o Belift Lab formado pelo reality show de sobrevivência I-LAND. </p>
+         <button>Saiba mais</button>
+      </div>
+    </article>
+    
+      <article class="cartao">
+         <img src="https://i.pinimg.com/736x/97/ac/0c/97ac0c8e178554deaef6767aeacd035b.jpg"Jungwon, Heeseung, Jay, Jake, Sunghoon, Sunoo e Ni-ki.">
+      <div class="texto">
+         <h3>JAY</h3>
+         <p>Jay nasceu em Seattle, Washington, mas se mudou para a Coreia quando tinha 9 anos. Jay, junto com Heeseung, Sunghoon e Jungwon eram trainees da Big Hit Entertainment. Ele treinou por 2 anos e 11 meses na Big Hit Entertainment. Ele treinou por dois anos e onze meses antes de participar do I-LAND.</p>
+         <button>Saiba mais</button>
+         </div>
+         </article>
+      </main>
+    
+<button class="alternar" onclick="esconder()">Alternar</button>
+
+<script>
+  function esconder(){
+     let cartao1 = document.getElementById("cartao1");
+     cartao1.classList.toggle("desativa");
+
+     let cartao2 = document.getElementById("cartao2");
+     cartao2.classList.toggle("desativa");
+  }
+</script>
 </body>
 </html>
 
